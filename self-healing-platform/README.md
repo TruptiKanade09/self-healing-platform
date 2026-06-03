@@ -96,7 +96,3 @@ self-healing-platform/
 ├── k8s/              # Manifests
 └── scripts/          # Kind setup & deploy
 ```
-
-## License
-
-MIT
