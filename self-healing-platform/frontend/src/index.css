@@ -1,0 +1,28 @@
+:root {
+  --bg: #0b0f14;
+  --surface: #141b24;
+  --border: #243044;
+  --text: #e8eef6;
+  --muted: #8fa3bc;
+  --accent: #3ddea8;
+  --warn: #f5c542;
+  --crit: #ff6b6b;
+  --healed: #5b9cff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Outfit", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+code,
+.mono {
+  font-family: "JetBrains Mono", monospace;
+}
